@@ -1,0 +1,15 @@
+{
+  "name": "orangeoutreach-landing-page",
+  "version": "1.0.0",
+  "description": "High-converting, white-label AI PR landing page for agencies.",
+  "scripts": {
+    "start": "serve -p 3000",
+    "dev": "serve -p 3000"
+  },
+  "dependencies": {
+    "hls.js": "^1.6.15"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
